@@ -6252,6 +6252,58 @@
    "n_bookmakers": 9,
    "our_home_prob": null,
    "actual_result": null
+  },
+  {
+   "event_id": "5a63a7925601135e1eca6f91ec27cda6",
+   "collected_at": "2026-12-09T01:13:05+00:00",
+   "collected_date": "2026-12-09",
+   "commence_time": "2026-12-09T03:10:00Z",
+   "home_team": "San Jose Sharks",
+   "away_team": "Seattle Kraken",
+   "market_home_prob": 0.5653,
+   "market_away_prob": 0.4347,
+   "n_bookmakers": 9,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "1d1338a5a4c07d81b0447543512eebc0",
+   "collected_at": "2026-12-09T01:13:05+00:00",
+   "collected_date": "2026-12-09",
+   "commence_time": "2026-12-10T00:10:00Z",
+   "home_team": "New Jersey Devils",
+   "away_team": "Detroit Red Wings",
+   "market_home_prob": 0.6592,
+   "market_away_prob": 0.3408,
+   "n_bookmakers": 8,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "7d0518c089c23ed9ebc53e6595221fd4",
+   "collected_at": "2026-12-09T01:13:05+00:00",
+   "collected_date": "2026-12-09",
+   "commence_time": "2026-12-10T00:40:00Z",
+   "home_team": "Dallas Stars",
+   "away_team": "Toronto Maple Leafs",
+   "market_home_prob": 0.6246,
+   "market_away_prob": 0.3754,
+   "n_bookmakers": 8,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+   "collected_at": "2026-12-09T01:13:05+00:00",
+   "collected_date": "2026-12-09",
+   "commence_time": "2026-12-10T02:40:00Z",
+   "home_team": "Los Angeles Kings",
+   "away_team": "San Jose Sharks",
+   "market_home_prob": 0.6462,
+   "market_away_prob": 0.3538,
+   "n_bookmakers": 8,
+   "our_home_prob": null,
+   "actual_result": null
   }
  ]
 }
