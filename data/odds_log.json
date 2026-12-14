@@ -6720,6 +6720,71 @@
    "n_bookmakers": 9,
    "our_home_prob": null,
    "actual_result": null
+  },
+  {
+   "event_id": "ab2c2eacc35e29d9a522b0a69d0a8f3b",
+   "collected_at": "2026-12-14T05:29:17+00:00",
+   "collected_date": "2026-12-14",
+   "commence_time": "2026-12-14T19:10:00Z",
+   "home_team": "Ottawa Senators",
+   "away_team": "Buffalo Sabres",
+   "market_home_prob": 0.6146,
+   "market_away_prob": 0.3854,
+   "n_bookmakers": 9,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "c4649c4ee56efffa22f0aad2beac71dc",
+   "collected_at": "2026-12-14T05:29:17+00:00",
+   "collected_date": "2026-12-14",
+   "commence_time": "2026-12-15T00:10:00Z",
+   "home_team": "Philadelphia Flyers",
+   "away_team": "Florida Panthers",
+   "market_home_prob": 0.4485,
+   "market_away_prob": 0.5515,
+   "n_bookmakers": 9,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "c7ed911153c1c0493da9e34be3a3e19e",
+   "collected_at": "2026-12-14T05:29:17+00:00",
+   "collected_date": "2026-12-14",
+   "commence_time": "2026-12-15T00:40:00Z",
+   "home_team": "Montréal Canadiens",
+   "away_team": "Edmonton Oilers",
+   "market_home_prob": 0.5237,
+   "market_away_prob": 0.4763,
+   "n_bookmakers": 9,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "bd20d3f4bacbceffcebb8afae3e454b3",
+   "collected_at": "2026-12-14T05:29:17+00:00",
+   "collected_date": "2026-12-14",
+   "commence_time": "2026-12-15T02:10:00Z",
+   "home_team": "Colorado Avalanche",
+   "away_team": "Utah Mammoth",
+   "market_home_prob": 0.5752,
+   "market_away_prob": 0.4248,
+   "n_bookmakers": 9,
+   "our_home_prob": null,
+   "actual_result": null
+  },
+  {
+   "event_id": "7ba233f382e63016355e276684b26426",
+   "collected_at": "2026-12-14T05:29:17+00:00",
+   "collected_date": "2026-12-14",
+   "commence_time": "2026-12-15T03:10:00Z",
+   "home_team": "San Jose Sharks",
+   "away_team": "Vancouver Canucks",
+   "market_home_prob": 0.6575,
+   "market_away_prob": 0.3425,
+   "n_bookmakers": 9,
+   "our_home_prob": null,
+   "actual_result": null
   }
  ]
 }
